@@ -1,4 +1,4 @@
-Introduction:
+#Introduction:
 git clone https://github.com/Ashvith20/Fastapi-OpenAI.git
 create your virtual environment -  python -m venv myvenv 
 Activate the virtual environment
